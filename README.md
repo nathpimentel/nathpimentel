@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Turning ideas into code and code into impact." src="./assets/banner.svg"/>
+<img width="100%" alt="Turning ideas into code and code into impact." src="./assets/banner-animated.svg"/>
 
 </div>
 
