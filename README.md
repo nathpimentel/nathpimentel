@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" alt="Nathália Pimentel — Data Engineering & Software Development" src="./assets/banner.svg"/>
+<img width="100%" alt="Nathália Pimentel" src="./assets/banner.svg"/>
 
-[![Data Engineering, Software Development, Automation & AI](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Data+Engineering;Software+Development;Automation+%26+Artificial+Intelligence)](https://git.io/typing-svg)
+[![Turning ideas into code and code into impact.](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Turning+ideas+into+code+and+code+into+impact.)](https://git.io/typing-svg)
 
 **Engineering solutions. Transforming data.**
 
@@ -20,7 +20,7 @@ Information Systems student at UNIRIO with hands-on experience in full-stack dev
 
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-164E63?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-64748B?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
