@@ -1,6 +1,6 @@
 # Nathália Pimentel
 
-🎓 *Estudante de Sistemas de Informação na UNIRIO.*
+*Estudante de Sistemas de Informação na UNIRIO.*
 
 ---
 
