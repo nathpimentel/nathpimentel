@@ -39,11 +39,11 @@ Information Systems student at UNIRIO with hands-on experience in full-stack dev
 | [Terra Alerta](https://github.com/nathpimentel/terra-alerta) | Software development project |
 | [Integral Riemann](https://github.com/nathpimentel/integral-riemann) | Computational mathematics |
 
-## GitHub Activity
+## 3D Contributions
 
 <div align="center">
 
-<img width="95%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=nathpimentel&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true"/>
+<img width="100%" alt="3D GitHub contributions" src="./profile-3d-contrib/profile-dark-tech.svg"/>
 
 </div>
 
