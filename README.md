@@ -49,6 +49,7 @@ Information Systems student at UNIRIO with hands-on experience in full-stack dev
 
 ## Connect with Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nathpimentel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/nathpimentel)
 [![GitHub](https://img.shields.io/badge/GitHub-nathpimentel-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/nathpimentel)
 
 <div align="center">
