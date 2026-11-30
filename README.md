@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Nathália Pimentel — Data Engineering & Software Development" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:164E63&height=220&section=header&text=Nath%C3%A1lia%20Pimentel&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Engineering%20%26%20Software%20Development&descAlignY=58&descSize=17"/>
+<img width="100%" alt="Nathália Pimentel — Data Engineering & Software Development" src="./assets/banner.svg"/>
 
 [![Data Engineering, Software Development, Automation & AI](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Data+Engineering;Software+Development;Automation+%26+Artificial+Intelligence)](https://git.io/typing-svg)
 
@@ -55,6 +55,6 @@ Information Systems student at UNIRIO with hands-on experience in full-stack dev
 
 <div align="center">
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,100:0D1117&height=100&section=footer"/>
+<img width="100%" alt="" src="./assets/footer.svg"/>
 
 </div>
