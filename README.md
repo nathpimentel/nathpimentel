@@ -28,7 +28,7 @@ Information Systems student at UNIRIO with hands-on experience in full-stack dev
 
 **Development & Automation**
 
-![Git, GitHub, GitLab, Selenium, VS Code and Linux](https://skillicons.dev/icons?i=git,github,gitlab,selenium,vscode,linux&theme=dark)
+![Git, GitHub, GitLab, Selenium and VS Code](https://skillicons.dev/icons?i=git,github,gitlab,selenium,vscode&theme=dark)
 
 ## Featured Projects
 
