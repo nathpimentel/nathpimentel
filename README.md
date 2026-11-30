@@ -12,13 +12,7 @@ Information Systems student at UNIRIO with hands-on experience in full-stack dev
 
 **Data Engineering & Analytics**
 
-![Python and PostgreSQL](https://skillicons.dev/icons?i=python,postgres&theme=dark)
-
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-164E63?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" title="Python" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" title="PostgreSQL" width="48" height="48"/> <img src="./assets/skills/databricks.svg" alt="Databricks" title="Databricks" width="48" height="48"/> <img src="./assets/skills/sql.svg" alt="SQL" title="SQL" width="48" height="48"/> <img src="./assets/skills/power-bi.svg" alt="Power BI" title="Power BI" width="48" height="48"/> <img src="./assets/skills/pandas.svg" alt="Pandas" title="Pandas" width="48" height="48"/>
 
 **Software Engineering**
 
