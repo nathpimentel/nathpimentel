@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Nathália Pimentel" src="./assets/banner.svg"/>
-
-[![Turning ideas into code and code into impact.](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Turning+ideas+into+code+and+code+into+impact.)](https://git.io/typing-svg)
+<img width="100%" alt="Turning ideas into code and code into impact." src="./assets/banner.svg"/>
 
 </div>
 
