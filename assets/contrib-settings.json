@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-dark-tech.svg",
+  "backgroundColor": "#0d1117",
+  "foregroundColor": "#e6edf3",
+  "strongColor": "#38bdf8",
+  "weakColor": "#94a3b8",
+  "radarColor": "#38bdf8",
+  "contribColors": [
+    "#202d40",
+    "#164e63",
+    "#0e7490",
+    "#0891b2",
+    "#67e8f9"
+  ],
+  "growingAnimation": false
+}
